@@ -1,0 +1,29 @@
+# Local configuration, logs and sensor downloads
+dados/
+sensores/
+*.log
+*.bak
+*.tmp
+*.partial
+
+# Build outputs
+*.exe
+*.dll
+*.pdb
+bin/
+obj/
+dist/
+verificacao/
+diagnostics.json
+diagnostico.json
+NexusPanel-preview.png
+video-frame.png
+settings-test.json
+validation.gif
+
+# Editor and OS metadata
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
